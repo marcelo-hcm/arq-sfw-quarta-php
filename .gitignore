@@ -1,0 +1,7 @@
+/vendor/
+/produtos.sqlite
+*.sqlite3
+*.db
+.env
+.idea/
+.vscode/

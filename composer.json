@@ -1,0 +1,20 @@
+{
+  "name": "app/produtos-cli",
+  "description": "CLI de produtos usando PHP 8.2, SQLite e Doctrine ORM",
+  "type": "project",
+  "require": {
+    "php": "^8.2",
+    "doctrine/orm": "^2.13",
+    "doctrine/dbal": "^3.6",
+    "ramsey/uuid": "^4.7",
+    "symfony/cache": "^7.4",
+    "ext-pdo_sqlite": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
